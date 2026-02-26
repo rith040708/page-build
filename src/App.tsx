@@ -1,10 +1,34 @@
+import girl from "../public/photo_2026-02-23_15-37-19.jpg";
+import teamwork from "../public/team work.jpg";
+import boy from "../public/boy.webp";
+import girlwork from "../public/girlwork.webp";
+import workteamboy3 from "../public/workteamboy3.jpg";
+import mancollection from "../public/men collection.jpeg";
+import intel from "../public/intel.png";
+import IBM from "../public/canvas IBM.png";
+import hTc from "../public/canvas hTc.png";
+import hp from "../public/canvas hp.png";
+import FedEx from "../public/canvas FedEx.png";
+import ebay from "../public/canvas ebay.png";
+import DIESEL from "../public/canvas DIESEL.png";
+import dell from "../public/canvas dell.png";
+import cocacola from "../public/canvas coca cola.png";
+import carlsverg from "../public/canvas carlsverg.png";
+import canon from "../public/canvas canon.png";
+import motorola from "../public/canvas motorola.png";
+import girlplaycomputer from "../public/girl play computer.jpeg";
+
+
+
+
 function App() {
+ 
   return (
     <>
       {/*  picture and button */}
       <section className="relative">
         <img
-          src="public/photo_2026-02-23_15-37-19.jpg"
+          src={girl}
           className="absolute inset-0 w-full h-full object-cover "
         />
         <div className="absolute inset-0 bg-white/25"></div>
@@ -210,10 +234,10 @@ function App() {
           Recent projects We have Completed So Far
         </h2>
         <div className="grid md:grid-cols-4 gap-4 px-6 max-w-6xl mx-auto">
-          <img src="public/team work.jpg" className="size-60" />
-          <img src="public/boy.webp" className="size-60" />
-          <img src="public/girlwork.webp" className="size-60" />
-          <img src="public/workteamboy3.jpg" className="size-60" />
+          <img src={teamwork} className="size-60" />
+          <img src={boy} className="size-60" />
+          <img src={girlwork} className="size-60" />
+          <img src={workteamboy3} className="size-60" />
           <h2 className="text-center  ">
             Included Everything you need to Create an Exceptional website
           </h2>
@@ -242,7 +266,7 @@ function App() {
 
       <section className="relative py-20">
         <img
-          src="public/men collection.jpeg"
+          src={mancollection}
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/60"></div>
@@ -274,41 +298,41 @@ function App() {
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 space-x-9 max-w-5xl mx-auto px-6 text-center bg-gray-200">
           <div className="p-4 ">
-            <img src="public/intel.png" className="size-40" />
+            <img src={intel} className="size-40" />
           </div>
           <div className="p-4 ">
-            <img src="public/canvas IBM.png" className="size-40" />
+            <img src={IBM} className="size-40" />
           </div>
           <div className="p-4 ">
-            <img src="public/canvas hTc.png" className="size-40" />
+            <img src={hTc} className="size-40" />
           </div>
           <div className="p-4 ">
-            <img src="public/canvas hp.png" className="size-40" />
+            <img src={hp} className="size-40" />
           </div>
 
           <div className="p-4 ">
-            <img src="public/canvas FedEx.png" className="size-40" />
+            <img src={FedEx} className="size-40" />
           </div>
           <div className="p-4 ">
-            <img src="public/canvas ebay.png" className="size-40" />
+            <img src={ebay} className="size-40" />
           </div>
           <div className="p-4 ">
-            <img src="public/canvas DIESEL.png" className="size-40" />
+            <img src={DIESEL} className="size-40" />
           </div>
           <div className="p-4 ">
-            <img src="public/canvas dell.png" className="size-40" />
+            <img src={dell} className="size-40" />
           </div>
           <div className="p-4 ">
-            <img src="public/canvas coca cola.png" className="size-40" />
+            <img src={cocacola} className="size-40" />
           </div>
           <div className="p-4 ">
-            <img src="public/canvas carlsverg.png" className="size-40" />
+            <img src={carlsverg} className="size-40" />
           </div>
           <div className="p-4 ">
-            <img src="public/canvas canon.png" className="size-40" />
+          <img src={canon} className=" size-40 "  />
           </div>
           <div className="p-4 ">
-            <img src="public/canvas motorola.png" className="size-40" />
+            <img src={motorola} className="size-40" />
           </div>
         </div>
       </section>
@@ -404,7 +428,7 @@ function App() {
 
       <section className="relative py-20">
         <img
-          src="public/girl play computer.jpeg"
+          src={girlplaycomputer}
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/60"></div>
